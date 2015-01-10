@@ -19,5 +19,5 @@
 <br>
 <br>
 <br>
-
-<h2 id='terminal'>Comando Gpio -> terminal</h2>
+<a name="lancha" id="terminal"></a>
+<h2>Comando Gpio terminal</h2>
