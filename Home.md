@@ -6,6 +6,18 @@
   <li>Comando Gpio -> Java</li>
   <li>Comando Gpio -> Php</li>
 </ol>
-
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
 
 <h2 id='terminal'>Comando Gpio -> terminal</h2>
